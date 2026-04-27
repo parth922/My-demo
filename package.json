@@ -1,0 +1,5 @@
+{
+  "dependencies": {
+    "@hubspot/cli": "^8.5.0"
+  }
+}
